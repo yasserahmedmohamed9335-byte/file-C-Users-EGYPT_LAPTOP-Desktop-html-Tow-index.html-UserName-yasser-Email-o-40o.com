@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <style>
+        /* label,
+        input {
+            display: block;
+            margin-bottom: 5px;
+        } */
+    </style>
+</head>
+
+<body>
+    <form action="test.py" method="post">
+        <div>
+            <label for="user">UserName</label>
+            <input type="text" required placeholder="UserName" value="yasser" readonly name="UserName" id="user">
+        </div>
+        <hr>
+        <div>
+            <label for="pass">password</label>
+            <input type="password" required placeholder="password" name="password" id="pass" minlength="10">
+        </div>
+        <hr>
+        <div>
+            <label for="mobil">Mobil</label>
+            <input type="number" required placeholder="+(123)2341000" name="mobil" id="mobil">
+        </div>
+        <hr>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" required placeholder="email" value="aa@yt.cx" id="email">
+        </div>
+        <hr>
+        <div>
+            <label for="subject">Subject</label>
+            <input type="text" required placeholder="subject" id="subject" autofocus>
+            </d <hr>
+            <div>
+                <label for="rang">Range</label>
+                <input type="range" min="0" max="500" step="50" value="0" id="rang">
+            </div>
+            <hr>
+            <div>
+                <label for="hidd">hidding</label>
+                <input type="hidden" id="hidd" value="yasser">
+            </div>
+            <br>
+            <input type="submit" value="send Data">
+            <input type="reset" value="Empty Form">
+    </form>
+    <hr>
+    <hr>
+    <hr>
+    <form action="" method="get">
+        <div>
+            <label for="name">UserName</label>
+            <input type="text" required placeholder="UserName" id="name" name="UserName" autofocus minlength="5"
+                maxlength="20">
+        </div>
+        <hr>
+        <div>
+            <label for="mail">Email</label>
+            <input type="email" required placeholder="Email" id="mail" name="Email" value="o@o.com" readonly>
+        </div>
+        <hr>
+        <div>
+            <label for="Token">Token</label>
+            <input type="hidden" value="b92f1fce391ad7af633723afd3055" id="Token">
+        </div>
+        <hr>
+        <div>
+            <label for="mobil">Mobil</label>
+            <input type="number" required placeholder="+(123)2341000" name="mobil" id="mobil">
+        </div>
+        <hr>
+        <div>
+
+            <input type="radio" name="os" id="Html" checked>
+            <label for="Html">Html</label>
+        </div>
+        <div>
+
+            <input type="radio" name="os" id="css">
+            <label for="css">CSS</label>
+        </div>
+        <div>
+
+            <input type="radio" name="os" id="php">
+            <label for="php">PHP</label>
+        </div>
+        <hr>
+        <div>
+
+            <input type="checkbox" name="os" id="Html1" checked>
+            <label for="Html1">Html</label>
+        </div>
+        <div>
+
+            <input type="checkbox" name="os" id="css1">
+            <label for="css1">CSS</label>
+        </div>
+        <div>
+
+            <input type="checkbox" name="os" id="php1">
+            <label for="php1">PHP</label>
+        </div>
+        <hr>
+        <label for="books">Choose Book</label>
+        <select name="" id="books" multiple>
+            <optgroup label="PHP">
+                <option value="">V5.0</option>
+                <option value="">V7.0</option>
+                <option value="">V8.0</option>
+                <option value="">V8.2</option>
+                <option value="">V903</option>
+            </optgroup>
+            <OPtgroup label="Python">
+                <option value="" selected>V5.0</option>
+                <option value="">V7.0</option>
+                <option value="">V8.0</option>
+                <option value="">V8.2</option>
+                <option value="">V903</option>
+            </OPtgroup>
+        </select>
+        <label for="text">Text</label>
+        <textarea name="" id="text" placeholder="Text" cols="30" role="20"></textarea>
+
+        <hr>
+        <input type="reset" value="Empty">
+        <input type="submit" value="Send">
+
+    </form>
+
+
+
+</body>
+
+</html>
